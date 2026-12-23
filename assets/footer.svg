@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title"><title id="title">STILL CREATING. STILL EXPLORING.</title><defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2" fill="#121212"/></pattern></defs><style>@media (prefers-reduced-motion: no-preference) {
+.reveal{animation: reveal 1.3s cubic-bezier(.2,.7,.25,1) both}.late{animation-delay:.35s}
+.orbit{animation:orbit 17s ease-in-out infinite}.float{animation:float 8s ease-in-out infinite}
+.film{animation:film 11s ease-in-out infinite}.draw{animation:draw 2.1s ease-out both}
+.scan{animation:scan 9s ease-in-out infinite}.flow{animation:flow 10s linear infinite}
+.morph{animation:morph 9s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes reveal{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes orbit{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes film{0%,100%{transform:translateX(0)}50%{transform:translateX(-24px)}}
+@keyframes draw{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
+@keyframes scan{0%,100%{transform:translateY(0);opacity:0}12%,70%{opacity:.6}80%,99%{transform:translateY(175px);opacity:0}}
+@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:48}}
+@keyframes morph{0%,100%{transform:skew(-8deg) scale(.95)}50%{transform:skew(8deg) scale(1.05)}}
+</style>
+<rect x="0" y="0" width="1200" height="300" fill="#7865F2"/><rect x="810" y="0" width="390" height="300" fill="url(#dots)"/><g class="orbit" style="transform-origin:1040px 145px"><g stroke="#121212" fill="none" stroke-width="1.4"><ellipse cx="1040" cy="145" rx="127" ry="18" transform="rotate(0 1040 145)"/><ellipse cx="1040" cy="145" rx="127" ry="26" transform="rotate(18 1040 145)"/><ellipse cx="1040" cy="145" rx="127" ry="34" transform="rotate(36 1040 145)"/><ellipse cx="1040" cy="145" rx="127" ry="42" transform="rotate(54 1040 145)"/><ellipse cx="1040" cy="145" rx="127" ry="50" transform="rotate(72 1040 145)"/><ellipse cx="1040" cy="145" rx="127" ry="58" transform="rotate(90 1040 145)"/><ellipse cx="1040" cy="145" rx="127" ry="66" transform="rotate(108 1040 145)"/><ellipse cx="1040" cy="145" rx="127" ry="74" transform="rotate(126 1040 145)"/><ellipse cx="1040" cy="145" rx="127" ry="82" transform="rotate(144 1040 145)"/><ellipse cx="1040" cy="145" rx="127" ry="90" transform="rotate(162 1040 145)"/></g></g><path d="M30 25H1170M30 270H1170" stroke="#121212" stroke-width="2"/><text x="35" y="48" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#121212">ENZO / CREATIVE PLAYGROUND</text><g class="reveal"><text x="28" y="145" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="800" fill="#121212" textLength="870" lengthAdjust="spacingAndGlyphs">STILL CREATING.</text><text x="28" y="232" font-family="Arial, Helvetica, sans-serif" font-size="81" font-weight="800" fill="#F4F0E8" textLength="1000" lengthAdjust="spacingAndGlyphs">STILL EXPLORING.</text></g><g class="float"><circle cx="1102" cy="208" r="43" fill="#C5F53E" stroke="#121212" stroke-width="2"/><path d="M1080 208H1124M1102 186V230" stroke="#121212" stroke-width="3"/></g>
+</svg>

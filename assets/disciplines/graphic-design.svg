@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330" role="img" aria-labelledby="title"><title id="title">Graphic design — typography and form</title><defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2" fill="#121212"/></pattern></defs><style>@media (prefers-reduced-motion: no-preference) {
+.reveal{animation: reveal 1.3s cubic-bezier(.2,.7,.25,1) both}.late{animation-delay:.35s}
+.orbit{animation:orbit 17s ease-in-out infinite}.float{animation:float 8s ease-in-out infinite}
+.film{animation:film 11s ease-in-out infinite}.draw{animation:draw 2.1s ease-out both}
+.scan{animation:scan 9s ease-in-out infinite}.flow{animation:flow 10s linear infinite}
+.morph{animation:morph 9s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+}
+@keyframes reveal{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes orbit{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes film{0%,100%{transform:translateX(0)}50%{transform:translateX(-24px)}}
+@keyframes draw{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
+@keyframes scan{0%,100%{transform:translateY(0);opacity:0}12%,70%{opacity:.6}80%,99%{transform:translateY(175px);opacity:0}}
+@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:48}}
+@keyframes morph{0%,100%{transform:skew(-8deg) scale(.95)}50%{transform:skew(8deg) scale(1.05)}}
+</style>
+<rect x="0" y="0" width="600" height="330" fill="#C5F53E"/><text x="24" y="28" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#121212">01 / DISCIPLINE</text><text x="420" y="28" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#121212">PRINT STUDY</text><rect x="330" y="45" width="270" height="285" fill="url(#dots)"/><path d="M315 45H421L600 210V330H502Z" fill="#121212"/><circle class="float" cx="482" cy="97" r="52" fill="#FF6846"/>
+<g class="reveal"><text x="19" y="151" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" fill="#121212" textLength="348" lengthAdjust="spacingAndGlyphs">GRAPHIC</text><text x="19" y="222" font-family="Arial, Helvetica, sans-serif" font-size="85" font-weight="800" fill="#121212" textLength="325" lengthAdjust="spacingAndGlyphs">DESIGN</text><text x="33" y="233" font-family="Arial, Helvetica, sans-serif" font-size="85" font-weight="800" fill="none" stroke="#F4F0E8" stroke-width="1.5" textLength="325" lengthAdjust="spacingAndGlyphs">DESIGN</text></g><path d="M370 260L553 74M386 313L595 103" stroke="#F4F0E8" stroke-width="2"/><rect x="24" y="276" width="260" height="30" fill="#121212"/><text x="35" y="296" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#F4F0E8">TYPE / FORM / COMPOSITION</text>
+</svg>
