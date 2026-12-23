@@ -1,12 +1,12 @@
-<img src="assets/hero.svg" alt="Personal Index 001 — ENZO. Developer / Designer / Creative Technologist. Philippines." width="100%">
+<img src="assets/hero.svg" alt="Personal Index 001 — ENZO. Developer / Designer / Creative Technologist. Exploring Cybersecurity. Philippines." width="100%">
 
 ## 01 / About
 
 > **Exploring the intersection of technology, design, and human experience.**
 
-I'm ENZO. I'm a BS Computer Science student at Batangas State University in the Philippines. My interests span software development, artificial intelligence, hardware development, graphic design, photography, and creative technology.
+Computer Science student with a growing interest in cybersecurity, software development, and creative technology. Currently developing my technical foundation while exploring potential career paths within computing.
 
-I enjoy bringing technical problem-solving and visual creativity together through the things I build.
+I study BS Computer Science at Batangas State University in the Philippines. My other interests include artificial intelligence, hardware development, graphic design, and photography.
 
 ---
 
