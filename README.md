@@ -9,10 +9,10 @@ I'm also interested in hardware and IoT, and I'm exploring cybersecurity as a po
 ## 01 / Disciplines
 
 <p>
-  <img src="assets/disciplines/graphic-design.svg" alt="Graphic design — typography, form and composition" width="49%">
-  <img src="assets/disciplines/photography.svg" alt="Photography — framing, light and observation" width="49%">
-  <img src="assets/disciplines/web-development.svg" alt="Web development — interfaces, code and interaction" width="49%">
-  <img src="assets/disciplines/computer-science.svg" alt="Computer science — systems, logic and exploration" width="49%">
+  <img src="assets/disciplines/graphic-design.svg" alt="The Design Archive — three original graphic designs, layered as an animated poster exhibition" width="49%">
+  <img src="assets/disciplines/photography.svg" alt="Through My Lens — four original photographs in a scrolling film contact sheet" width="49%">
+  <img src="assets/disciplines/web-development.svg" alt="Beyond the Browser — actual ENZO portfolio preview and decorative interface grid" width="49%">
+  <img src="assets/disciplines/computer-science.svg" alt="Behind the Logic — computational graphics, AcciSense logo and Pecunia mascot" width="49%">
 </p>
 
 - **Graphic design** · Typography, visual composition and creative experimentation.
@@ -22,25 +22,31 @@ I'm also interested in hardware and IoT, and I'm exploring cybersecurity as a po
 
 ## 02 / Selected works
 
-<img src="assets/projects/accisense.svg" alt="AcciSense cover — illustrated road infrastructure and detection regions" width="100%">
+<img src="assets/projects/accisense.svg" alt="AcciSense — original project logo within an illustrated road-infrastructure composition" width="100%">
 
 ### AcciSense
 
 An AI-powered road accident detection and alert system that uses existing CCTV infrastructure to identify road accidents and notify authorized responders.
 
-**Collaborative project technology:** AcciSense uses YOLO and OpenCV in its existing accident detection system.
+**Collaborative project.** The existing detection system uses YOLO and OpenCV. I did not implement or train its computer vision model.
 
-<a href="https://github.com/enzolanoria/PECUNIA"><img src="assets/projects/pecunia.svg" alt="Pecunia cover — abstract finance interface" width="100%"></a>
+<a href="https://github.com/enzolanoria/PECUNIA"><img src="assets/projects/pecunia.svg" alt="Pecunia — original lime-green ZENO mascot against a purple finance-project cover" width="100%"></a>
 
 ### [Pecunia](https://github.com/enzolanoria/PECUNIA)
 
-A personal finance and expense management project.
+A personal finance and expense management project featuring the ZENO mascot.
 
-<img src="assets/projects/portfolio.svg" alt="Personal Portfolio cover — an original abstract gallery interface" width="100%">
+<img src="assets/projects/outcode.svg" alt="Outcode — project details and visuals pending" width="100%">
+
+### Outcode
+
+Project description, contribution details, branding and repository link pending verification.
+
+<img src="assets/projects/portfolio.svg" alt="Personal Portfolio — actual preview of the ENZO website" width="100%">
 
 ### Personal Portfolio
 
-A digital portfolio exploring creative development, graphic design, photography, and interactive web experiences.
+A personal digital portfolio exploring creative development, graphic design, photography, and interactive web experiences through creative galleries and experimental motion.
 
 ## 03 / Technical toolkit
 
