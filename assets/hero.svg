@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description">
+  <title id="title">ENZO.</title>
+  <desc id="description">A monochromatic typographic cover with an architectural wireframe, electric lime accents, and the subtitle Developer / Designer / Creative Technologist. Philippines.</desc>
+
+  <rect width="1200" height="480" fill="#0D0D0D"/>
+  <rect x="20.5" y="20.5" width="1159" height="439" fill="none" stroke="#262626"/>
+
+  <!-- Editorial grid -->
+  <g fill="none" stroke="#262626">
+    <path d="M48 85.5H1152M48 402.5H1152M749.5 85V402M1120.5 85V402"/>
+    <path d="M749 141.5H1152M749 346.5H1152" stroke-dasharray="2 8"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#F1F1ED">
+    <rect x="48" y="46" width="8" height="8" fill="#C5F53E"/>
+    <text x="69" y="55">PERSONAL INDEX / 001</text>
+    <text x="1152" y="55" text-anchor="end" fill="#858585">PHILIPPINES</text>
+  </g>
+
+  <!-- Primary typography -->
+  <g fill="#F1F1ED" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="176" letter-spacing="-10">
+    <text x="39" y="290">ENZO<tspan fill="#C5F53E">.</tspan></text>
+  </g>
+  <text x="48" y="341" fill="#858585" font-family="Arial, Helvetica, sans-serif" font-size="20">Developer / Designer / Creative Technologist</text>
+
+  <!-- Orthographic form study -->
+  <g fill="none" stroke="#262626" stroke-width="1">
+    <circle cx="943" cy="244" r="147"/>
+    <circle cx="943" cy="244" r="111"/>
+    <path d="M786 244H1100M943 91V397M830 131L1056 357M830 357L1056 131" stroke-dasharray="3 7"/>
+    <rect x="805" y="108" width="276" height="272"/>
+    <path d="M805 108H828M805 108V131M1081 108H1058M1081 108V131M805 380H828M805 380V357M1081 380H1058M1081 380V357" stroke="#858585"/>
+  </g>
+
+  <g fill="none" stroke="#858585" stroke-width="1.15" opacity="0.85" transform="rotate(-29 943 244)">
+    <ellipse cx="943" cy="244" rx="124" ry="73"/>
+    <ellipse cx="943" cy="244" rx="124" ry="48"/>
+    <ellipse cx="943" cy="244" rx="124" ry="22"/>
+    <ellipse cx="943" cy="244" rx="124" ry="91"/>
+    <ellipse cx="943" cy="244" rx="106" ry="91"/>
+    <ellipse cx="943" cy="244" rx="75" ry="91"/>
+    <ellipse cx="943" cy="244" rx="41" ry="91"/>
+    <ellipse cx="943" cy="244" rx="10" ry="91"/>
+    <path d="M819 244H1067M943 153V335"/>
+  </g>
+  <g fill="none" stroke="#F1F1ED" stroke-width="1.45" opacity="0.8">
+    <ellipse cx="943" cy="244" rx="125" ry="91" transform="rotate(-29 943 244)"/>
+    <ellipse cx="943" cy="244" rx="124" ry="14" transform="rotate(57 943 244)"/>
+  </g>
+  <g fill="none" stroke="#C5F53E" stroke-width="1.8">
+    <path d="M851 305Q901 335 997 223Q1029 180 1035 169"/>
+    <path d="M1035 169L1071 133H1100" stroke-width="1"/>
+  </g>
+  <circle cx="1035" cy="169" r="4" fill="#C5F53E"/>
+  <circle cx="851" cy="305" r="2.5" fill="#C5F53E"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.7" fill="#858585">
+    <text x="48" y="436">COMPUTER SCIENCE / BATANGAS STATE UNIVERSITY</text>
+    <text x="1152" y="436" text-anchor="end">FORM STUDY — 01</text>
+  </g>
+</svg>
